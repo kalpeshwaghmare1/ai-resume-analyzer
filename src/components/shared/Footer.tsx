@@ -15,17 +15,18 @@ export default function Footer() {
             <p className="text-sm text-secondary mt-1 leading-relaxed">
               AI-powered ATS analysis and resume optimization for modern job seekers.
             </p>
-            <span className="text-xs text-secondary/60 mt-3">
-              © 2026 AI Resume Analyzer
-            </span>
+            <div className="text-xs text-secondary/60 mt-3 flex flex-col gap-0.5">
+              <span>© 2026 AI Resume Analyzer</span>
+              <span>Designed by <span className="font-medium text-secondary">Kalpesh Waghmare</span></span>
+            </div>
           </div>
-          
+
           <div className="flex gap-2xl mt-xl md:mt-0 text-left">
             <div className="flex flex-col gap-2">
               <span className="text-sm font-bold text-on-surface tracking-wider uppercase mb-1">Product</span>
               <Link className="text-sm font-medium text-secondary hover:text-primary transition-colors" to="/#features">Features</Link>
               <Link className="text-sm font-medium text-secondary hover:text-primary transition-colors" to="/#how-it-works">How It Works</Link>
-              <a className="text-sm font-medium text-secondary hover:text-primary transition-colors" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a className="text-sm font-medium text-secondary hover:text-primary transition-colors" href="https://github.com/kalpeshwaghmare1/ai-resume-analyzer" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
             <div className="flex flex-col gap-2">
               <span className="text-sm font-bold text-on-surface tracking-wider uppercase mb-1">Legal</span>
